@@ -1,37 +1,41 @@
-<h1 align="center">Hi 👋, I'm <a href="https://ramla-azouni-portfolio.vercel.app/" target="blank">
-<i>Ramla</i></a></h1>
-<h3 align="center">An aspiring Web developer from Tunisia </h3>
+<div align="center">
+
+<h1>Hey, I'm Ramla 👋</h1>
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=650&lines=Computer+Engineer;Building+things+around+creators+%2B+AI;Tech+%C3%97+Product+%C3%97+Creator+Economy;Currently+building+at+8Flamez"
+  alt="Typing SVG"
+/>
 
 <br/>
-<a target="_blank" align="center">
-  <img align="right"  height="400" width="400" alt="GIF" src=moto.png>
-</a>
 
-- 🔭 I’m currently <b> a freelance Software Developer  </b></a>
-
-- 🌱 I’m currently learning NextJs & NestJs
-
-- 💬 Ask me about **Software Dev & Problem-Solving**
-
-- 📫 How to reach me **ramlaazouni@outlook.com**
-
-- 📄 Check My <a href="https://portfolio-ramla-azouni.vercel.app/" target="blank">Portfolio & Resume</a>
-<br/>
-<h3 align="center" > <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Connect with me 🤝 </h3>
-
-<p align="center">
-
- <div align="center"  class="icons-social" style="margin-left: 10px;">
-        <a style="margin-left: 10px;"  target="_blank" href="https://www.linkedin.com/in/raamlaa">
-			<img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png"></a>
-        <a style="margin-left: 10px;" target="_blank" href="https://github.com/raamlaa">
-		<img src="https://img.icons8.com/doodle/40/000000/github--v1.png"></a>
-		<a style="margin-left: 5px;" target="_blank" href="https://ramla-azouni-portfolio.vercel.app/">
-					<img src="https://img.icons8.com/plasticine/0.5x/resume.png" ></a>
-      </div>
-
+<p>
+I somehow ended up somewhere between <b>engineering, creators, product and operations.</b>
 </p>
 
+<p>
+Most of the time I hear <i>"can we build something for this?"</i><br/>
+and then I go figure it out.
+</p>
 
+<br/>
 
-<i> Credit: [Saurabh Chavan](https://github.com/100rabhcsmc) </i> 
+<a href="https://www.linkedin.com/in/raamlaa/">
+  <img src="https://img.shields.io/badge/LinkedIn-Ramla_Azouni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://ramla.cc">
+  <img src="https://img.shields.io/badge/Portfolio-ramla.cc-black?style=for-the-badge"/>
+</a>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs,nodejs,python,supabase,postgres,gcp,git" />
+
+<br/><br/>
+
+<sub>
+currently building creator-tech, internal tools & random things I think should exist
+</sub>
+
+</div>
